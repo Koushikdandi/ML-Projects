@@ -1,0 +1,3 @@
+2025-08-25 14:32:10,619-INFO-Starting main program
+2025-08-25 14:32:10,619-ERROR-Error occurred
+2025-08-25 14:32:10,619-ERROR-Error in C:\Users\sunee\OneDrive - iTouch Solutions\Desktop\ML-Projects\testing.py , line 9 : Custom error: division by zero

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Health Dashboard</title>
+</head>
+<body>
+    <h2>Enter Your Health Information</h2>
+    <form action="/predict" method="POST">
+        Age: <input type="number" name="Age" required><br><br>
+        Sex: <select name="Sex"><option>Male</option><option>Female</option></select><br><br>
+        BMI: <input type="text" name="BMI" required><br><br>
+        Glucose Level: <input type="text" name="GlucoseLevel" required><br><br>
+        Cholesterol Level: <input type="text" name="CholesterolLevel" required><br><br>
+        Smoker: <select name="Smoker"><option>Yes</option><option>No</option></select><br><br>
+        Alcohol Consumption: <select name="AlcoholConsumption"><option>High</option><option>Moderate</option><option>Low</option></select><br><br>
+        Physical Activity: <select name="PhysicalActivity"><option>Low</option><option>Moderate</option><option>High</option></select><br><br>
+        Diet Quality: <select name="DietQuality"><option>Poor</option><option>Average</option><option>Good</option></select><br><br>
+        Blood Pressure: <select name="BloodPressure"><option>Normal</option><option>High</option><option>Low</option></select><br><br>
+        Family History: <select name="FamilyHistory"><option>Yes</option><option>No</option></select><br><br>
+
+        <input type="submit" value="Predict Health Risks">
+    </form>
+</body>
+</html>

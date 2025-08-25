@@ -1,0 +1,65 @@
+2025-08-24 16:57:18,964-INFO-NumExpr defaulting to 16 threads.
+2025-08-24 16:57:21,891-INFO-Entered the data ingestion method or component
+2025-08-24 16:57:21,921-INFO-Read the dataset as dataframe
+2025-08-24 16:57:21,931-INFO-Train test split initiated
+2025-08-24 16:57:21,961-INFO-Ingestion of the data is completed
+2025-08-24 17:49:56,724-INFO-Entered the data ingestion method or component
+2025-08-24 17:49:56,735-INFO-Read the dataset as dataframe
+2025-08-24 17:49:56,743-INFO-Train test split initiated
+2025-08-24 17:49:56,752-INFO-Ingestion of the data is completed
+2025-08-24 17:49:56,785-INFO-Read train and test data completed
+2025-08-24 17:49:56,789-INFO-Obtaining preprocessing object
+2025-08-24 17:49:56,790-INFO-Categorical columns: ['Sex', 'Smoker', 'AlcoholConsumption', 'PhysicalActivity', 'DietQuality', 'BloodPressure', 'FamilyHistory']
+2025-08-24 17:49:56,790-INFO-Numerical columns: ['Age', 'BMI', 'GlucoseLevel', 'CholesterolLevel']
+2025-08-24 17:49:56,809-INFO-Applying preprocessing object on training and testing data
+2025-08-24 17:49:56,843-INFO-Saved preprocessing object
+2025-08-24 17:55:21,905-INFO-Entered the data ingestion method or component
+2025-08-24 17:55:21,917-INFO-Read the dataset as dataframe
+2025-08-24 17:55:21,924-INFO-Train test split initiated
+2025-08-24 17:55:21,931-INFO-Ingestion of the data is completed
+2025-08-24 17:55:21,963-INFO-Read train and test data completed
+2025-08-24 17:55:21,963-INFO-Obtaining preprocessing object
+2025-08-24 17:55:21,963-INFO-Categorical columns: ['Sex', 'Smoker', 'AlcoholConsumption', 'PhysicalActivity', 'DietQuality', 'BloodPressure', 'FamilyHistory']
+2025-08-24 17:55:21,963-INFO-Numerical columns: ['Age', 'BMI', 'GlucoseLevel', 'CholesterolLevel']
+2025-08-24 17:55:21,965-INFO-Applying preprocessing object on training and testing data
+2025-08-24 17:55:21,982-INFO-Saved preprocessing object
+2025-08-24 18:24:40,364-INFO-Splitting training and test input data
+2025-08-24 18:26:08,932-INFO-Splitting training and test input data
+2025-08-24 18:30:43,368-INFO-Splitting training and test input data
+2025-08-24 18:30:52,821-INFO-Splitting training and test input data
+2025-08-24 18:43:45,952-INFO-Splitting training and test input data
+2025-08-24 18:44:46,543-INFO-Splitting training and test input data
+2025-08-24 18:44:46,544-INFO-Training model: Random Forest
+2025-08-24 18:44:53,805-INFO-Random Forest -> Train R2: 1.000, Test R2: -1.600
+2025-08-24 18:44:53,805-INFO-Training model: Decision Tree
+2025-08-24 18:44:53,844-INFO-Decision Tree -> Train R2: 1.000, Test R2: -0.800
+2025-08-24 18:44:53,844-INFO-Training model: Gradient Boosting
+2025-08-24 18:44:54,249-INFO-Gradient Boosting -> Train R2: -0.219, Test R2: -1.000
+2025-08-24 18:44:54,249-INFO-Training model: Logistic Regression
+2025-08-24 18:44:54,311-INFO-Logistic Regression -> Train R2: -0.597, Test R2: -1.200
+2025-08-24 18:44:54,311-INFO-Training model: XGBoost
+2025-08-24 18:44:54,705-INFO-XGBoost -> Train R2: 1.000, Test R2: -1.400
+2025-08-24 18:44:54,706-INFO-Training model: CatBoost
+2025-08-24 18:45:00,826-INFO-CatBoost -> Train R2: 0.412, Test R2: -1.400
+2025-08-24 18:45:00,826-INFO-Training model: AdaBoost
+2025-08-24 18:45:01,521-INFO-AdaBoost -> Train R2: -0.429, Test R2: -0.800
+2025-08-24 18:45:01,521-INFO-Training model: KNN
+2025-08-24 18:45:01,553-INFO-KNN -> Train R2: -0.513, Test R2: -1.800
+2025-08-24 18:47:49,616-INFO-Splitting training and test input data
+2025-08-24 18:47:49,617-INFO-Training model: Random Forest
+2025-08-24 20:36:31,824-INFO-Splitting training and test input data
+2025-08-24 20:36:31,824-INFO-X_train shape: (100, 22), y_train shape: (100, 11)
+2025-08-24 20:36:31,824-INFO-X_test shape: (20, 22), y_test shape: (20, 11)
+2025-08-24 20:38:45,602-INFO-Splitting training and test input data
+2025-08-24 20:38:45,602-INFO-X_train shape: (100, 22), y_train shape: (100, 11)
+2025-08-24 20:38:45,602-INFO-X_test shape: (20, 22), y_test shape: (20, 11)
+2025-08-24 20:40:10,095-INFO-Splitting training and test input data
+2025-08-24 20:40:10,095-INFO-X_train shape: (100, 22), y_train shape: (100, 11)
+2025-08-24 20:40:10,095-INFO-X_test shape: (20, 22), y_test shape: (20, 11)
+2025-08-24 20:41:10,641-INFO-Splitting training and test input data
+2025-08-24 20:41:10,641-INFO-X_train shape: (100, 22), y_train shape: (100, 11)
+2025-08-24 20:41:10,642-INFO-X_test shape: (20, 22), y_test shape: (20, 11)
+2025-08-24 20:58:03,689-INFO-Splitting training and test input data
+2025-08-24 20:58:03,689-INFO-X_train shape: (100, 22), y_train shape: (100, 11)
+2025-08-24 20:58:03,689-INFO-X_test shape: (20, 22), y_test shape: (20, 11)
+2025-08-24 21:05:40,275-INFO-NumExpr defaulting to 16 threads.

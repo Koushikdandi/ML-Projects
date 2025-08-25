@@ -1,0 +1,31 @@
+2025-08-23 12:39:49,791-INFO-Hey baby..shall we start..?
+2025-08-23 12:42:25,076-INFO-Hey baby..shall we start..?
+2025-08-23 12:42:25,076-INFO-Hi this Koushik ,this is the testing logger process
+
+2025-08-23 13:26:54,167-INFO-Starting main program
+2025-08-23 13:26:54,167-INFO-Dividing two numbers
+2025-08-23 13:27:08,934-INFO-Starting main program
+2025-08-23 13:27:08,934-ERROR-Error occurred
+2025-08-23 13:27:08,934-ERROR-('Custom error: division by zero', <module 'sys' (built-in)>)
+2025-08-23 14:22:58,279-INFO-Starting main program
+2025-08-23 14:22:58,279-ERROR-Error occurred
+2025-08-23 14:22:58,279-ERROR-Error in C:\Users\sunee\OneDrive - iTouch Solutions\Desktop\ML-Projects\testing.py , line 9 : Custom error: division by zero
+2025-08-23 16:08:35,734-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:08:38,855-INFO-Entered the data ingestion method or component
+2025-08-23 16:08:56,370-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:08:57,846-INFO-Entered the data ingestion method or component
+2025-08-23 16:09:57,940-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:09:59,317-INFO-Entered the data ingestion method or component
+2025-08-23 16:13:42,202-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:13:43,620-INFO-Entered the data ingestion method or component
+2025-08-23 16:15:16,272-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:15:17,649-INFO-Entered the data ingestion method or component
+2025-08-23 16:18:35,594-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:18:36,911-INFO-Entered the data ingestion method or component
+2025-08-23 16:19:28,393-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:19:29,953-INFO-Entered the data ingestion method or component
+2025-08-23 16:36:11,374-INFO-NumExpr defaulting to 16 threads.
+2025-08-23 16:36:12,737-INFO-Entered the data ingestion method or component
+2025-08-23 16:36:12,770-INFO-Read the dataset as dataframe
+2025-08-23 16:36:12,779-INFO-Train test split initiated
+2025-08-23 16:36:12,797-INFO-Ingestion of the data is completed

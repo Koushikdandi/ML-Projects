@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Risk Prediction Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        .high-risk {
+            background-color: #f8d7da; /* light red */
+            color: #721c24;            /* dark red text */
+            font-weight: bold;
+        }
+        .low-risk {
+            background-color: #d4edda; /* light green */
+            color: #155724;            /* dark green text */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>Health Risk Prediction Results</h2>
+    
+    <table>
+        <tr>
+            <th>Disease</th>
+            <th>Risk Level</th>
+        </tr>
+        {% for disease, risk in results.items() %}
+        <tr>
+            <td>{{ disease }}</td>
+            <td class="{% if risk == 1 %}high-risk{% else %}low-risk{% endif %}">
+                {% if risk == 1 %} High Risk {% else %} Low Risk {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h3>Recommendations</h3>
+    <ul>
+        {% for rec in recommendations %}
+            <li>{{ rec }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

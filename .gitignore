@@ -1,1 +1,25 @@
-venv 
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# CatBoost training temp files
+catboost_info/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Model artifacts (keep if needed for deployment)
+# comment out these lines if you want to push models
+
